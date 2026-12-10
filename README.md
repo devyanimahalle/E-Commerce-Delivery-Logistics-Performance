@@ -1,6 +1,6 @@
 # E-Commerce Delivery & Logistics Performance Analytics
 
-End-to-end Python data analytics, statistical regression, and interactive Streamlit dashboard pipeline evaluating regional hub transit delays and SLA compliance.
+End-to-end Python data analytics, statistical regression, and interactive Streamlit dashboard pipeline evaluating regional hub transit delays and SLA compliance. Built as a Data Analytics and Visualisation course(college) graded project.
 
 ## Project Structure
 - `generate_data.py` — Generates synthetic e-commerce shipment records (`data/logistics_data.csv`).
